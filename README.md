@@ -17,3 +17,8 @@ python -m decode_suite
 ## Notes
 - Requires Python 3. `gov_encrypt.py` needs the `cryptography` package for encryption/decryption.
 - Local GUI tools; no network services.
+
+## Install
+```bash
+pip install -r requirements.txt
+```
